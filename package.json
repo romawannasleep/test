@@ -1,0 +1,15 @@
+{
+  "name": "google-forms-clone",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w apps/server\" \"npm run dev -w apps/client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
